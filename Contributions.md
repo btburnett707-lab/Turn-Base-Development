@@ -1,3 +1,9 @@
+## Contribution Records
+
+| ID | Date | Contribution | Origin | Development | Implementation |
+|---|---|---|---|---|---|
+| TB-0001 | 2026-12-11 | Attribution framework | C | C | H |
+
 # Contribution Ledger
 
 This document records significant creative and technical contributions throughout the development of Turn Base.
