@@ -21,10 +21,6 @@ Idea origination, development and implementation are recorded separately. Human 
 
 Attribution may be revised when additional development records clarify the origin of a contribution.
 
-## Contribution Records
-
-ID	Date	Contribution	Origin	Development	Implementation
-
 ## Contribution Balance
 
 The project seeks an ethical balance between human and artificial creative involvement. Contribution classifications do not independently establish copyright ownership or numerical authorship percentages.
